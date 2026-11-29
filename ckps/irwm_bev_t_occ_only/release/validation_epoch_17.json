@@ -1,0 +1,134 @@
+{
+  "routes": 44,
+  "samples": 2223,
+  "features": {
+    "nmse": 0.6474393179174561,
+    "mse": 9.479975794231875,
+    "corridor_nmse": 0.7106911126320417,
+    "cosine": 0.708131980915216,
+    "dynamic_nmse": 0.7595587227040863,
+    "temporal_nmse": 0.227797059511784,
+    "multiscale_nmse": 0.6141949240511152
+  },
+  "features_by_horizon": [
+    {
+      "seconds": 0.5,
+      "samples": 2223,
+      "nmse": 0.2812251888694819,
+      "mse": 4.384986958683904,
+      "corridor_nmse": 0.255327773701485,
+      "cosine": 0.8477503364010003,
+      "dynamic_nmse": 0.43217735246554506,
+      "temporal_nmse": 0.27729023474524594,
+      "multiscale_nmse": 0.2630979177205615
+    },
+    {
+      "seconds": 1.0,
+      "samples": 2223,
+      "nmse": 0.4717788560449192,
+      "mse": 7.190414588621914,
+      "corridor_nmse": 0.4492623682225603,
+      "cosine": 0.7605800478779084,
+      "dynamic_nmse": 0.6423301811468692,
+      "temporal_nmse": 0.1857899651635192,
+      "multiscale_nmse": 0.44717689026758795
+    },
+    {
+      "seconds": 1.5,
+      "samples": 2223,
+      "nmse": 0.6185405071367297,
+      "mse": 9.18418710295059,
+      "corridor_nmse": 0.6398726525409394,
+      "cosine": 0.7074341343374763,
+      "dynamic_nmse": 0.7578795907019336,
+      "temporal_nmse": 0.19798932452797152,
+      "multiscale_nmse": 0.5891296683877264
+    },
+    {
+      "seconds": 2.0,
+      "samples": 2223,
+      "nmse": 0.7288006237845028,
+      "mse": 10.637446447690756,
+      "corridor_nmse": 0.8086577612224646,
+      "cosine": 0.6746773752633162,
+      "dynamic_nmse": 0.8275405613356113,
+      "temporal_nmse": 0.20847627816590247,
+      "multiscale_nmse": 0.6946793680309284
+    },
+    {
+      "seconds": 2.5,
+      "samples": 2223,
+      "nmse": 0.8092604302711118,
+      "mse": 11.667733976340111,
+      "corridor_nmse": 0.950771644748362,
+      "cosine": 0.6544024996188006,
+      "dynamic_nmse": 0.8755967039288136,
+      "temporal_nmse": 0.21356851569834798,
+      "multiscale_nmse": 0.7678709006422123
+    },
+    {
+      "seconds": 3.0,
+      "samples": 2186,
+      "nmse": 0.8635322505238399,
+      "mse": 12.440908870016449,
+      "corridor_nmse": 1.0509335528326385,
+      "cosine": 0.6416020754107835,
+      "dynamic_nmse": 0.9109750954674561,
+      "temporal_nmse": 0.21174175588819663,
+      "multiscale_nmse": 0.8146426349346614
+    }
+  ],
+  "occupancy": {
+    "cross_entropy": 0.1393230951546662,
+    "valid_cells": 9295015,
+    "miou": 0.6556155681610107,
+    "vehicle_iou": 0.6150493621826172,
+    "pedestrian_iou": 0.43305084109306335,
+    "by_horizon": [
+      {
+        "seconds": 0.5,
+        "valid_cells": 2563198,
+        "miou": 0.6707445383071899,
+        "vehicle_iou": 0.702808678150177,
+        "pedestrian_iou": 0.4644351601600647
+      },
+      {
+        "seconds": 1.0,
+        "valid_cells": 2039032,
+        "miou": 0.6659925580024719,
+        "vehicle_iou": 0.6419620513916016,
+        "pedestrian_iou": 0.44349679350852966
+      },
+      {
+        "seconds": 1.5,
+        "valid_cells": 1598642,
+        "miou": 0.6549896597862244,
+        "vehicle_iou": 0.5924813151359558,
+        "pedestrian_iou": 0.43262410163879395
+      },
+      {
+        "seconds": 2.0,
+        "valid_cells": 1260247,
+        "miou": 0.6423327326774597,
+        "vehicle_iou": 0.5676532983779907,
+        "pedestrian_iou": 0.42592594027519226
+      },
+      {
+        "seconds": 2.5,
+        "valid_cells": 1008596,
+        "miou": 0.6348734498023987,
+        "vehicle_iou": 0.5591986179351807,
+        "pedestrian_iou": 0.41486069560050964
+      },
+      {
+        "seconds": 3.0,
+        "valid_cells": 825300,
+        "miou": 0.6248859763145447,
+        "vehicle_iou": 0.5403836369514465,
+        "pedestrian_iou": 0.3944636583328247
+      }
+    ]
+  },
+  "agent_miou": 0.5240501016378403,
+  "initialization": "scratch"
+}

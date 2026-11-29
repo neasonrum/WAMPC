@@ -1,0 +1,8 @@
+{
+  "epoch": 24,
+  "next_batch": 0,
+  "updates": 178008,
+  "best_epoch": 17,
+  "best_agent_miou": 0.5240501016378403,
+  "best_feature_nmse": 0.6474393179174561
+}

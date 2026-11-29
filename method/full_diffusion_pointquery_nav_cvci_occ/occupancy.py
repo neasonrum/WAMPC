@@ -69,7 +69,13 @@ class FutureOccupancy(nn.Module):
             visible = F.grid_sample(self.visibility.expand(len(pose), -1, -1, -1), source / BEV_EXTENT_M,
                                     mode="nearest", align_corners=False)[:, 0].bool()
             covered = (source.abs() <= SEMANTIC_EXTENT_M - 0.25).all(-1)
-        valid = visible & covered & feature_coverage.flatten(0, 1)[:, 0]
+        # Source-frame support follows the pose even when future features are unavailable.
+        if feature_coverage is None:
+            feature_limit = BEV_EXTENT_M - BEV_EXTENT_M / source.shape[1]
+            valid_bev = (source.abs() <= feature_limit + 1e-5).all(-1)
+        else:
+            valid_bev = feature_coverage.flatten(0, 1)[:, 0]
+        valid = visible & covered & valid_bev
         valid &= valid_horizon.flatten()[:, None, None]
         return targets.masked_fill(~valid, IGNORE_INDEX).unflatten(0, (batch, horizons))
 

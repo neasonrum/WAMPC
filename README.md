@@ -1,3 +1,15 @@
+# Current release: standalone OCC-only world model
+
+[WM source and inference guide](method/irwm_bev_t_occ/README.md) ·
+[Best WM checkpoint: epoch 17](ckps/irwm_bev_t_occ_only/release/epoch_17.pt) ·
+[Validation report](ckps/irwm_bev_t_occ_only/release/validation_epoch_17.json)
+
+This branch publishes the 24-epoch, from-scratch OCC-only BEV WM and its selected
+epoch 17 weights. Vehicle/pedestrian mean IoU 52.41%; pooled mIoU 65.56%.
+Historical E2E/joint experiment notes below are retained as background.
+
+---
+
 [Six-GPU recovery and integrity checks](docs/POINTQUERY_NAV_RECOVERY_20261126.md).
 
 # Current experiment: point-query E2E with navigation fusion

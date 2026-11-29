@@ -1,0 +1,66 @@
+{
+  "epoch": 17,
+  "sha256": "f39f11167957c3e6713f463310e5779d344b9ba55d1cd521fb37666cfd3c8a60",
+  "joint_bcde_strict_load": true,
+  "features": {
+    "nmse": 0.6474393179174561,
+    "mse": 9.479975794231875,
+    "corridor_nmse": 0.7106911126320417,
+    "cosine": 0.708131980915216,
+    "dynamic_nmse": 0.7595587227040863,
+    "temporal_nmse": 0.227797059511784,
+    "multiscale_nmse": 0.6141949240511152
+  },
+  "agent_miou": 0.5240501016378403,
+  "occupancy": {
+    "cross_entropy": 0.1393230951546662,
+    "valid_cells": 9295015,
+    "miou": 0.6556155681610107,
+    "vehicle_iou": 0.6150493621826172,
+    "pedestrian_iou": 0.43305084109306335,
+    "by_horizon": [
+      {
+        "seconds": 0.5,
+        "valid_cells": 2563198,
+        "miou": 0.6707445383071899,
+        "vehicle_iou": 0.702808678150177,
+        "pedestrian_iou": 0.4644351601600647
+      },
+      {
+        "seconds": 1.0,
+        "valid_cells": 2039032,
+        "miou": 0.6659925580024719,
+        "vehicle_iou": 0.6419620513916016,
+        "pedestrian_iou": 0.44349679350852966
+      },
+      {
+        "seconds": 1.5,
+        "valid_cells": 1598642,
+        "miou": 0.6549896597862244,
+        "vehicle_iou": 0.5924813151359558,
+        "pedestrian_iou": 0.43262410163879395
+      },
+      {
+        "seconds": 2.0,
+        "valid_cells": 1260247,
+        "miou": 0.6423327326774597,
+        "vehicle_iou": 0.5676532983779907,
+        "pedestrian_iou": 0.42592594027519226
+      },
+      {
+        "seconds": 2.5,
+        "valid_cells": 1008596,
+        "miou": 0.6348734498023987,
+        "vehicle_iou": 0.5591986179351807,
+        "pedestrian_iou": 0.41486069560050964
+      },
+      {
+        "seconds": 3.0,
+        "valid_cells": 825300,
+        "miou": 0.6248859763145447,
+        "vehicle_iou": 0.5403836369514465,
+        "pedestrian_iou": 0.3944636583328247
+      }
+    ]
+  }
+}
