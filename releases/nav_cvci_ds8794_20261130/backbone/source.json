@@ -1,0 +1,28 @@
+{
+  "source": "https://s3.eu-central-1.amazonaws.com/avg-projects-2/garage_2/models/pretrained_models.zip",
+  "zip_bytes": 2686570563,
+  "zip_crc_verified": true,
+  "member": "pretrained_models/all_towns/model_0030_1.pth",
+  "checkpoint_sha256": "0ff5062a234f5919385957c4b46df8a10adcf09a88a427198e0e2e655b5935cb",
+  "state_dict_entries": 1332,
+  "garage_commit": "48e6a6dbcb133220333bd65e242fbc2b492bb15b",
+  "config_summary": {
+    "backbone": "transFuser",
+    "image_architecture": "regnety_032",
+    "lidar_architecture": "regnety_032",
+    "predict_checkpoint_len": 10,
+    "target_speeds": [
+      0.0,
+      4.0,
+      8.0,
+      10,
+      13.88888888,
+      16,
+      17.77777777,
+      20
+    ],
+    "train_sampling_rate": 1,
+    "val_towns": []
+  },
+  "is_full_diffusion_checkpoint": false
+}

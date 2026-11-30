@@ -1,3 +1,7 @@
+## 单导航 E2E + CVCI WM：DS87.94 完整权重
+
+[模型、全部权重、续训状态与恢复说明](releases/nav_cvci_ds8794_20261130/README.md)。评测219条有效路线，DS87.94 / SR71.23%；不是完整220条成绩。
+
 # Current release: standalone OCC-only world model
 
 [WM source and inference guide](method/irwm_bev_t_occ/README.md) ·

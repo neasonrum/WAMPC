@@ -1,0 +1,15 @@
+{
+  "progress": {
+    "epoch": 10,
+    "step_in_epoch": 0,
+    "updates": 9270,
+    "best_score": 1.4548904391679456,
+    "best_epoch": 10,
+    "validation_pending": false
+  },
+  "sha256": "b1f9f049af17d2cc3eede6c67b322177950c776197fa246891931248782e159d",
+  "optimizer_saved": true,
+  "scheduler_saved": true,
+  "bytes": 298996615,
+  "unix": 1795690235.0467298
+}

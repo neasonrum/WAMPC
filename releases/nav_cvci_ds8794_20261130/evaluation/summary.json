@@ -1,0 +1,50 @@
+{
+  "unix": 1795705964.6616979,
+  "complete_220_routes": false,
+  "expected_routes": 220,
+  "valid_driving_results": 219,
+  "missing_route_ids": [
+    "3800"
+  ],
+  "states": {
+    "done": 219,
+    "error": 1
+  },
+  "unrecovered_errors": {
+    "3800": {
+      "route_id": "3800",
+      "classification": "infrastructure_error",
+      "status": "Not started",
+      "record": null,
+      "attempt": "/fs/scratch/projects/common_ai/nix3sgh_cache/WMMPC/full_diffusion_pointquery_nav_cvci_8a100_20261126_v1/carla25/routes/route_3800/attempt_02",
+      "returncode": -9,
+      "supervisor_reason": "external_carla_server_exit",
+      "server_exit": {},
+      "shared_server": true,
+      "inference_steps": 25,
+      "queue_worker": "13188135_gpu0/lane0"
+    }
+  },
+  "attempt_classifications": {
+    "driving_result": 219,
+    "infrastructure_error": 11
+  },
+  "checkpoint_sha256": "85c366a2fb5f36a226843b0c298ad4278ba51219faf0cbc821b5f51b53fe69d4",
+  "inference_steps": 25,
+  "group_count": 8,
+  "metrics_observed_routes": {
+    "DS": 87.9428395525114,
+    "route_completion_percent": 96.46283105022832,
+    "SR_percent": 71.23287671232876,
+    "routes": 219,
+    "Efficiency": 220.83090209690977,
+    "Comfortness_percent_upstream_tool": 21.385461469910528,
+    "metric_errors": [],
+    "efficiency_routes": 217,
+    "comfort_routes": 219
+  },
+  "metrics_full_benchmark": null,
+  "wall_seconds_to_latest_route_result": 15713.109055757523,
+  "comfort_comparability_note": "Uses the existing upstream script with its 0.1s convention; actual simulator step is 0.05s. Exact paper comparability is not established.",
+  "merged_observed_results": "/fs/scratch/projects/common_ai/nix3sgh_cache/WMMPC/full_diffusion_pointquery_nav_cvci_8a100_20261126_v1/carla25/partial_results.json"
+}

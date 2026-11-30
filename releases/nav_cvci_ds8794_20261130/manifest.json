@@ -1,0 +1,63 @@
+{
+  "repository": "neasonrum/WAMPC",
+  "branch": "codex/nav-cvci-ds8794-20261130",
+  "tag": "wmmpc-nav-cvci-ds8794-20261130",
+  "method": "full_diffusion_pointquery_nav_cvci",
+  "epoch": 10,
+  "updates": 9270,
+  "navigation_targets": 1,
+  "inference_steps": 25,
+  "seed": 901,
+  "overspeed_brake_threshold_kmh": 35,
+  "metrics": {
+    "valid_routes": 219,
+    "expected_routes": 220,
+    "DS": 87.9428395525114,
+    "SR_percent": 71.23287671232876,
+    "successes": 156,
+    "unscored_routes": [
+      "3800"
+    ],
+    "complete_220_routes": false
+  },
+  "checkpoint_components": {
+    "planner_base": 196,
+    "adapter": 106,
+    "world_model": 152
+  },
+  "resume": {
+    "epoch": 10,
+    "updates": 9270,
+    "optimizer": true,
+    "scheduler": true,
+    "rank_states": 8
+  },
+  "assets": {
+    "joint_epoch10.pt": {
+      "bytes": 98425523,
+      "sha256": "85c366a2fb5f36a226843b0c298ad4278ba51219faf0cbc821b5f51b53fe69d4"
+    },
+    "latest_resume.pt": {
+      "bytes": 298996615,
+      "sha256": "b1f9f049af17d2cc3eede6c67b322177950c776197fa246891931248782e159d"
+    },
+    "navigation_initializer.pt": {
+      "bytes": 31141175,
+      "sha256": "b8a9b1ff1a5d3bc1d42a8052be6c224dc3afad5887cf7015e44ca7c455c6e6de"
+    },
+    "world_initializer.pt": {
+      "bytes": 178237189,
+      "sha256": "b83eba4a33bb90031c43fea668087346a7e5a6af8aada53a8c5094f6f0703c2a"
+    },
+    "tfpp_all_towns_seed1.pth": {
+      "bytes": 483676856,
+      "sha256": "0ff5062a234f5919385957c4b46df8a10adcf09a88a427198e0e2e655b5935cb"
+    },
+    "frozen_source_snapshot.zip": {
+      "bytes": 827193,
+      "sha256": "4390424f0a01272a71fe461cfff189716b6e8512a6f19d2246e1943b8e636ebf"
+    }
+  },
+  "code_base_commit": "1ee316151bd83f0822b45e326470f0cccfc57aff",
+  "carla_garage_commit": "48e6a6dbcb133220333bd65e242fbc2b492bb15b"
+}

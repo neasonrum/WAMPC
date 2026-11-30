@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "synthetic_world_and_25_ddim_forward": true,
+  "frozen_tfpp_strictly_loaded": true,
+  "strict_components": {
+    "planner_base": 196,
+    "adapter": 106,
+    "world_model": 152
+  },
+  "runtime_tensors_equal_original": true,
+  "best_and_latest_model_tensors_equal": true,
+  "resume_optimizer_states": 449,
+  "resume_rank_states": 8,
+  "resume_scheduler_saved": true,
+  "source_sha256_files_matched": 267,
+  "carla_garage_commit": "48e6a6dbcb133220333bd65e242fbc2b492bb15b",
+  "path_shape": [
+    1,
+    10,
+    2
+  ],
+  "temporal_delta_shape": [
+    1,
+    6,
+    2
+  ],
+  "verification": "CPU loading and synthetic forward; recorded219-route DS is from the original unchanged evaluation",
+  "unix": 1796027199.7112424
+}

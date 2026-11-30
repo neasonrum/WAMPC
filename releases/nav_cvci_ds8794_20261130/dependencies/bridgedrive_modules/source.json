@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/ShuLiu-ETHZ/BridgeDrive.git",
+  "commit": "85aa089a321a7b7cbc42aa58b3be508eb223d9e2",
+  "source_directory": "BridgeDrive_adaptation_DiffusionDrive/navsim/agents/diffusiondrive/modules",
+  "files": [
+    "blocks.py",
+    "conditional_unet1d.py"
+  ]
+}

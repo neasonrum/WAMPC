@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/fs/scratch/projects/common_ai/nix3sgh_cache/WMMPC/full_diffusion_pointquery_nav_cvci_8a100_20261126_v1/carla25/selected_best.pt",
+  "checkpoint_sha256": "85c366a2fb5f36a226843b0c298ad4278ba51219faf0cbc821b5f51b53fe69d4",
+  "selected_epoch": 10,
+  "selection_metric": "route_macro_future_ade_m",
+  "validation_score": 1.4548904391679456,
+  "routes": 220,
+  "inference_steps": 25,
+  "unix": 1795690240.4799097
+}

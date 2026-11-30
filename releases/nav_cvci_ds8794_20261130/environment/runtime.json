@@ -1,0 +1,16 @@
+{
+  "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+  "packages": {
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "numpy": "1.26.4",
+    "timm": "1.0.28",
+    "diffusers": "0.39.0",
+    "einops": "0.8.1",
+    "jsonpickle": "4.1.1",
+    "filterpy": "1.4.5",
+    "scipy": "1.15.3",
+    "opencv-python": "4.9.0.80"
+  },
+  "notes": "Observed server environment for the uploaded trained model; CARLA0.9.15 and system graphics/runtime dependencies are separate."
+}
